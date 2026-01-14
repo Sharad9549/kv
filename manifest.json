@@ -1,0 +1,8 @@
+{
+"name":"Gym Management App",
+"short_name":"GymApp",
+"start_url":"index.html",
+"display":"standalone",
+"theme_color":"#2c7be5",
+"background_color":"#ffffff"
+}

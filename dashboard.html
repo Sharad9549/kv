@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>Dashboard</title>
+</head>
+<body onload="auth()">
+<header>
+<h2>Gym Dashboard</h2>
+<button onclick="logout()">Logout</button>
+</header>
+<nav>
+<button onclick="location.href='members.html'">Members</button>
+<button onclick="downloadCSV()">Export Excel</button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+<title>Members</title>
+</head>
+<body onload="auth();loadMembers()">
+<h3>Add Member</h3>
+<input id="name" placeholder="Name">
+<input id="phone" placeholder="Phone">
+<input id="months" type="number" placeholder="Months">
+<input id="amount" type="number" placeholder="Amount">
+<button onclick="addMember()">Add</button>
+<table id="tbl">
+<tr><th>Name</th><th>Phone</th><th>End Date</th></tr>
+</table>
+<script src="app.js"></script>
+</body>
+</html>
